@@ -1,0 +1,28 @@
+# Dataset
+
+candidates.jsonl
+
+# Generated outputs
+
+*.csv
+
+# Embeddings / model cache
+
+cache/
+*.npz
+
+# Python
+
+**pycache**/
+*.pyc
+
+# macOS
+
+.DS_Store
+
+# Old versions (keep local only)
+
+rank_v6.py
+rank_v8.py
+rank_v9.py
+rank_final.py
